@@ -159,3 +159,5 @@ function dl(n,t,m){const a=document.createElement('a');a.href=URL.createObjectUR
 function csv(){const H=['Код','Нэр','UMDNS','Дотоод код','Эмнэлэг','Тасаг','Өрөөний тоот','Үйлдвэрлэгч','Загвар','Серийн дугаар','Он','Үнэ','Төлөв','Шалгалт тохируулга'];const R=S.eq.map(e=>[e.id,e.nm,e.um,e.in,e.org,e.dp,e.rm,e.mf,e.md,e.sn,e.yr,e.pr,e.st,e.cal]);return [H,...R].map(r=>r.map(c=>'"'+String(c??'').replace(/"/g,'""')+'"').join(',')).join('\n')}
 render();
 </script></body></html>
+
+
